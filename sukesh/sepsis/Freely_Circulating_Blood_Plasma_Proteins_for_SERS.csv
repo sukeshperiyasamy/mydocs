@@ -1,0 +1,11 @@
+Protein,Function,SERS Detection,Notes
+C-Reactive Protein (CRP),Inflammation marker,Yes,Freely circulating; detectable without lysis
+Procalcitonin (PCT),Sepsis biomarker,Yes,Circulates in serum; label-free and labeled SERS reported
+Serum Amyloid A (SAA),Acute-phase inflammation marker,Limited,Some SERS detection; mostly labeled assays
+Presepsin (sCD14-ST),Sepsis biomarker,Limited,Non-encapsulated fragment of CD14; indirect SERS detection
+sTREM-1,Amplifies inflammation,Emerging,Soluble form; studies suggest possible label-free SERS
+Matrix Metalloproteinase-9 (MMP-9),"Tissue remodeling, inflammation",Yes,Detectable in serum; used in multiplex panels
+High Mobility Group Box 1 (HMGB1),Late sepsis mediator,Emerging,Extracellular protein; label-free potential
+Albumin,"Carrier protein, maintains osmotic pressure",Yes,Most abundant plasma protein; strong spectral background
+Immunoglobulin G (IgG),Adaptive immunity,Yes,Readily detected; often used in biosensor testing
+Fibrinogen,Coagulation,Limited,Large protein; weaker signal in label-free formats
